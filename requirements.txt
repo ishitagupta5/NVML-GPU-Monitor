@@ -1,0 +1,2 @@
+nvidia-ml-py3>=11.495.46
+pynvml>=11.5.0
